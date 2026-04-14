@@ -23,7 +23,7 @@ export default function Counter() {
           <button 
             onClick={() => setCount(0)}
             className="px-6 py-2 bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold rounded-lg transition-colors"
-          >
+          >Reset
             
           </button>
 
